@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Print Service</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align:center;
+            margin-top:50px;
+            background:#f4f4f4;
+        }
+        .box{
+            background:white;
+            width:400px;
+            margin:auto;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px gray;
+        }
+        button{
+            background:#007bff;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            border-radius:5px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Cloud Print App</h1>
+    <p>Upload your PDF for remote printing.</p>
+
+    <input type="file" id="fileInput">
+    <br><br>
+
+    <button onclick="uploadFile()">Upload</button>
+
+    <p id="status"></p>
+</div>
+
+<script>
+function uploadFile() {
+    let file = document.getElementById("fileInput").files[0];
+
+    if(!file){
+        alert("Please select a file");
+        return;
+    }
+
+    document.getElementById("status").innerHTML =
+    "File uploaded successfully (Demo Version)";
+}
+</script>
+
+</body>
+</html>
